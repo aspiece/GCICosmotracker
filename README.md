@@ -37,6 +37,15 @@ Start with the shared `--nav-bg`, `--color-primary`, `--color-surface`, `--color
 
 Use the [Cosmo build skill](.agents/skills/cosmo-tracker-build/SKILL.md) when building or stuck; use the [privacy review skill](.agents/skills/cosmo-tracker-privacy-review/SKILL.md) for anything involving identity, Sheet access, or release. These are development aids, not permissions or working security controls.
 
+## Backup plan: Google Form for logging only
+
+If the tracker is unavailable, students can still log an activity through a district-owned Google Form. Keep the approved responder link in Google Classroom or another school-only channel so it is reachable even when the tracker is down. The form is not a place to view hours or check approval status.
+
+- **Set up access.** Add only the approved Cosmo student accounts or class group as responders. Do not use “Anyone with the link.” Collect **verified** Google email addresses. Keep **View results summary** and **Allow response editing** off. Leave **Limit to 1 response** off so students can log multiple activities. See Google's guides to [responder access and settings](https://support.google.com/docs/answer/2839588) and [verified emails](https://support.google.com/docs/answer/139706).
+- **Ask for the essentials.** Require activity date, practical/theory type, skill, and whole minutes. Ask for quantity only if the instructor confirms it is needed. Don't ask for student names, client information, photos, or free-text notes. Show this confirmation: “Entry received. Your instructor will review it before it counts. Please don't enter the same activity again in the tracker.”
+- **Keep responses separate.** Send responses to a private, staff-only Google Sheet, not straight into tracker totals. When the tracker comes back, designated staff match the verified email to the roster, check for duplicate entries, and enter each valid response once as **Pending**. Mark each response as transferred or held for follow-up. The instructor still reviews it before any hours or MPAs count.
+- **Test before sharing.** With fictional activities, confirm that an approved student can submit twice but can't see responses or the Sheet, and that a signed-out visitor and unapproved account can't submit. Include a sending-school account if students use one. Verify that transferring a response twice does not create a second entry. If approved accounts can't access the form, ask GISD IT before using real data. Don't make it public to get around sign-in.
+
 ## Rules that don't change
 
 - No real student data, roster, original worksheet, production links/IDs, credentials, screenshots with identifying data, or exports in GitHub, AI prompts, test fixtures, or support tickets. Keep live data in district-approved Google services. No personal Google accounts for ownership.
